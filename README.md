@@ -117,6 +117,7 @@
 - [Arduino Amiga Floppy Disk Reader/Writer aka DrawBridge](https://amiga.robsmithdev.co.uk/)
 - [Basic 2.0 Extractor](https://www.c64-tools.com/basic-2-extractor) - Extract a Basic 2.0 code from a D64 image and export it as PNG
 - [C64 Kernal Mod v1.1](http://tools.anemo.se/c64/kernal-mod/?fbclid=IwAR3hiJevlTdmYnKbBVhx9ofUx5ZBaZOr4MqM582hvgptxvgifMLseFYcwcY) - Modify text and colours of kernal
+- [ImgaViewer](https://github.com/mbruines/imgaviewer) - Windows image viewer and graphics converter for Commodore 64, Amiga (OCS/ECS/AGA/RTG), and MSX formats
 - [RetroPIC - Graphics converter for retro machines](https://github.com/marlow75/retropic)
 - [The Pictorial C64 Fault Guide](https://www.pictorial64.com/)
 
